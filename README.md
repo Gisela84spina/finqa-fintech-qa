@@ -11,8 +11,8 @@ Proyecto de automatización de pruebas para un flujo financiero de transferencia
 
 ## 📌 Qué cubre este proyecto
 
-- **Automatización Web (API/UI):** pruebas con Playwright + TypeScript, ejecutadas contra el servidor de `src/`.
-- **Idempotencia en transferencias:** verifica que reintentar una misma operación no genere movimientos duplicados, un riesgo crítico en sistemas de pagos.
+- **Automatización de API:** pruebas con Playwright + TypeScript contra el servidor de `src/`, ejecutadas automáticamente en CI.
+- **Idempotencia y concurrencia en transferencias:** verifica que reintentar una misma operación o enviar solicitudes simultáneas no genere movimientos duplicados, un riesgo crítico en sistemas de pagos.
 - **Automatización Mobile en la nube:** pruebas E2E con WebdriverIO v9 + Appium + Mocha en un Google Pixel 7 Pro real, vía BrowserStack App Automate.
 - **CI:** workflow de GitHub Actions que ejecuta la suite automáticamente.
 - **Análisis con IA:** uso de Claude para derivar reglas de negocio, criterios de aceptación y matrices de casos borde (valores límite, timeouts, precisión monetaria) antes de escribir los tests.
@@ -29,7 +29,8 @@ finqa-fintech-qa/
 │   └── server.js               # Servidor de la aplicación bajo prueba
 ├── tests/
 │   ├── transfers.idempotency.spec.ts   # Pruebas Web: idempotencia de transferencias
-│   └── mobile/                 # Pruebas E2E Mobile (WebdriverIO + Appium)
+│   └── mobile/
+│       └── smoke.spec.ts       # Prueba E2E Mobile (WebdriverIO + Appium + BrowserStack)
 ├── playwright.config.ts        # Configuración del runner web
 ├── wdio.conf.ts                # Configuración del runner mobile (BrowserStack)
 └── package.json                # Dependencias y scripts
@@ -82,9 +83,13 @@ La suite mobile valida flujos críticos de usuario sobre hardware real alojado e
    npm install
    ```
 
-3. Ejecutar pruebas Web (Playwright):
+3. Ejecutar pruebas de API (Playwright):
 
    ```bash
+   # Servidor corregido: todos los tests pasan
+   FIX_BUG=true npx playwright test
+
+   # Servidor con defecto: TC-IDEM-02 falla a propósito (ver "Hallazgo")
    npx playwright test
    ```
 
@@ -103,6 +108,23 @@ La suite mobile valida flujos críticos de usuario sobre hardware real alojado e
    ```
 
 > ⚠️ Las credenciales de BrowserStack se leen desde variables de entorno. Nunca las subas al repositorio.
+
+---
+
+## 🐞 Hallazgo: race condition en transferencias
+
+El servidor de prueba (`src/server.js`) tiene dos modos, controlados por la variable de entorno `FIX_BUG`, para poder reproducir el defecto y comprobar su corrección:
+
+| Modo | Comando | TC-IDEM-02 (doble clic simultáneo) |
+|---|---|---|
+| Con defecto (por defecto) | `npx playwright test` | ❌ Falla: dos pedidos simultáneos con la misma `idempotency_key` devuelven `201` y `201`, es decir, se debita dos veces. |
+| Corregido | `FIX_BUG=true npx playwright test` | ✅ Pasa: devuelve `201` y `409`, y se debita una sola vez. |
+
+**Causa:** el servidor verifica si la clave ya existe, espera (simulando latencia) y recién después la registra. En esa ventana entran dos pedidos y ambos se procesan.
+
+**Corrección:** registrar la clave de forma síncrona, antes de cualquier operación asíncrona, para que el segundo pedido la encuentre ocupada y reciba `409 Conflict`.
+
+TC-IDEM-01 (dos pedidos secuenciales con la misma clave) pasa en ambos modos.
 
 ---
 
