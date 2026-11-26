@@ -1,0 +1,877 @@
+2026-11-25T23:22:41.097Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"android","appium:deviceName":"Google Pixel 7 Pro","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://sample.app","projectName":"FinQA Mobile E2E","buildName":"build-mobile-01","sessionName":"TC-MOB-01: Smoke Test Mobile","debug":true,"networkLogs":true,"wdioService":"9.44.3"}],"isNonBstackA11yWDIO":false,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-11-25T23:22:41.118Z CLI info    Should start debug utility: undefined
+2026-11-25T23:22:41.129Z CLI info [testhub:module]   [54422807-a3d2-4e87-8552-1c6e248f44da]  Starting testhub from 41695:0
+2026-11-25T23:22:41.144Z CLI info   [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-11-25T23:22:41.156Z CLI info   [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-11-25T23:22:42.222Z CLI info   [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-11-25T23:22:42.223Z CLI info   [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-11-25T23:22:42.225Z CLI info   [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-11-25T23:22:42.590Z CLI info [testhub:module]   [54422807-a3d2-4e87-8552-1c6e248f44da]  startBuild: response=z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm
+2026-11-25T23:22:42.598Z CLI info  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:22:44.282Z CLI info  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-11-25T23:22:44.287Z CLI info  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-11-25T23:22:44.893Z CLI info [testhub:module]  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  stopBuild: z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm request={"finished_at":"2026-11-25T23:22:44.282Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-11-25T23:22:44.895Z CLI info  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:22:45.106Z CLI info [TEST REPORTING AND ANALYTICS:module]  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  Visit https://automation.browserstack.com/builds/z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm to view build report, insights, and many more debugging information all at one place!
+2026-11-25T23:22:45.122Z CLI info [main]  [z517rpzf0s77qa04hghoqe8bfzcrt7ie9f42elhm]  [54422807-a3d2-4e87-8552-1c6e248f44da]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-11-25T23:44:20.634Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"android","appium:deviceName":"Google Pixel 7 Pro","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://sample.app","projectName":"FinQA Mobile E2E","buildName":"build-mobile-01","sessionName":"TC-MOB-01: Smoke Test Mobile","debug":true,"networkLogs":true,"wdioService":"9.44.3"}],"isNonBstackA11yWDIO":false,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-11-25T23:44:20.665Z CLI info    Should start debug utility: undefined
+2026-11-25T23:44:20.675Z CLI info [testhub:module]   [c5083023-fec3-4ad2-8b1b-38160cc78930]  Starting testhub from 42089:0
+2026-11-25T23:44:20.684Z CLI info   [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-11-25T23:44:20.694Z CLI info   [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-11-25T23:44:21.522Z CLI info   [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-11-25T23:44:21.523Z CLI info   [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-11-25T23:44:21.524Z CLI info   [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-11-25T23:44:21.782Z CLI info [testhub:module]   [c5083023-fec3-4ad2-8b1b-38160cc78930]  startBuild: response=n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e
+2026-11-25T23:44:21.791Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:44:31.850Z CLI info [sdk:service]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Driver initialized as primary driver: platformIndex=0
+2026-11-25T23:44:53.067Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+    integrations: { browserstack: [Object] }
+  }
+} to 42089:0 (target=/api/v2/builds/n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e/batch)
+2026-11-25T23:44:53.074Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-11-25T23:44:52.150Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42089:0 (target=/api/v2/builds/n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e/batch)
+2026-11-25T23:44:53.778Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'WebdriverIO-mocha',
+      testFrameworkVersion: '9.44.3',
+      testFrameworkState: 'LOG',
+      timestamp: '2026-11-25T23:44:53.742Z',
+      uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+      kind: 'TEST_LOG',
+      message: '"Sesion mobile iniciada exitosamente en BrowserStack."',
+      level: 'INFO',
+      test_run_uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7'
+    }
+  ]
+} to 42089:0 (target=/api/v2/builds/n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e/logs/batch)
+2026-11-25T23:44:53.792Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.44.3","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"cc55cbe1-30e2-4aba-943c-31aaad52fcf7","test_result":"passed","test_id":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_name":"TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_code":"async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,\"El contexto mobile debe estar definido\");console.info(\"Sesion mobile iniciada exitosamente en BrowserStack.\")}","test_file_path":"/Users/administrador/finqa-fintech-qa/tests/mobile/smoke.spec.ts","test_location":"tests/mobile/smoke.spec.ts","test_scope":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_scopes":["FINQA - Mobile E2E Suite (BrowserStack)"],"test_tags":[],"test_started_at":"2026-11-25T23:44:52.150Z","automate_session_name":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_failure":null,"test_failure_reason":null,"test_failure_type":null,"test_ended_at":"2026-11-25T23:44:53.758Z","automate_session_status":"passed","test_deferred":true,"logs":[]}
+2026-11-25T23:44:53.795Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'passed',
+    duration_in_ms: 1608,
+    started_at: '2026-11-25T23:44:52.150Z',
+    finished_at: '2026-11-25T23:44:53.758Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42089:0 (target=/api/v2/builds/n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e/batch)
+2026-11-25T23:44:53.797Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: 'edff3515e84acf8703afbed95d087efb562f073f',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#2' },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7 Pro',
+              chromedriverPorts: [ [ 18100, 18110 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              systemPort: 8200,
+              bundleID: 'org.wikipedia.alpha',
+              bundleId: 'org.wikipedia.alpha',
+              skipServerInstallation: true,
+              udid: '28201FDH300CE2',
+              appPackage: 'org.wikipedia.alpha',
+              appActivity: 'org.wikipedia.main.MainActivity',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true
+            },
+            platformName: 'Android',
+            'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#2' },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28201FDH300CE2',
+            chromedriverPorts: [ [ 18100, 18110 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            systemPort: 8200,
+            bundleID: 'org.wikipedia.alpha',
+            bundleId: 'org.wikipedia.alpha',
+            skipServerInstallation: true,
+            udid: '28201FDH300CE2',
+            appPackage: 'org.wikipedia.alpha',
+            appActivity: 'org.wikipedia.main.MainActivity',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            deviceUDID: '28201FDH300CE2',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2340',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7 Pro',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 130,
+            viewportRect: { left: 0, top: 130, width: 1080, height: 2049 }
+          },
+          platform: 'android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-11-25T23:44:52.150Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'passed',
+      duration_in_ms: 1608,
+      started_at: '2026-11-25T23:44:52.150Z',
+      finished_at: '2026-11-25T23:44:53.758Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  }
+] to 42089:0
+2026-11-25T23:44:53.799Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-25T23:44:54.437Z CLI info [testhub:request-queue-handler]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Processing batch event [
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'WebdriverIO-mocha',
+        testFrameworkVersion: '9.44.3',
+        testFrameworkState: 'LOG',
+        timestamp: '2026-11-25T23:44:53.742Z',
+        uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7',
+        kind: 'TEST_LOG',
+        message: '"Sesion mobile iniciada exitosamente en BrowserStack."',
+        level: 'INFO',
+        test_run_uuid: 'cc55cbe1-30e2-4aba-943c-31aaad52fcf7'
+      }
+    ]
+  }
+] to 42089:0
+2026-11-25T23:44:54.438Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-25T23:44:54.774Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-11-25T23:44:54.976Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-11-25T23:44:55.580Z CLI info [testhub:module]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  stopBuild: n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e request={"finished_at":"2026-11-25T23:44:54.773Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-11-25T23:44:55.584Z CLI info  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:44:55.776Z CLI info [TEST REPORTING AND ANALYTICS:module]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Visit https://automation.browserstack.com/builds/n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e to view build report, insights, and many more debugging information all at one place!
+2026-11-25T23:44:55.797Z CLI info [main]  [n7weym099q5dw8wlyqwyeeimslozs4rhvnot2t8e]  [c5083023-fec3-4ad2-8b1b-38160cc78930]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-11-25T23:46:06.517Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"android","appium:deviceName":"Google Pixel 7 Pro","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://sample.app","projectName":"FinQA Mobile E2E","buildName":"build-mobile-01","sessionName":"TC-MOB-01: Smoke Test Mobile","debug":true,"networkLogs":true,"wdioService":"9.44.3"}],"isNonBstackA11yWDIO":false,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-11-25T23:46:06.549Z CLI info    Should start debug utility: undefined
+2026-11-25T23:46:06.556Z CLI info [testhub:module]   [d4b1765f-c37c-429a-8a43-f997489e91cb]  Starting testhub from 42186:0
+2026-11-25T23:46:06.587Z CLI info   [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-11-25T23:46:06.594Z CLI info   [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-11-25T23:46:07.572Z CLI info   [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-11-25T23:46:07.587Z CLI info   [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-11-25T23:46:07.590Z CLI info   [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-11-25T23:46:07.738Z CLI info [testhub:module]   [d4b1765f-c37c-429a-8a43-f997489e91cb]  startBuild: response=dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj
+2026-11-25T23:46:07.743Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:46:16.367Z CLI info [sdk:service]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Driver initialized as primary driver: platformIndex=0
+2026-11-25T23:46:32.674Z CLI info [testhub:request-queue-handler]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+    integrations: { browserstack: [Object] }
+  }
+} to 42186:0 (target=/api/v2/builds/dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj/batch)
+2026-11-25T23:46:32.682Z CLI info [testhub:request-queue-handler]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-11-25T23:46:31.874Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42186:0 (target=/api/v2/builds/dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj/batch)
+2026-11-25T23:46:33.410Z CLI info [testhub:request-queue-handler]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'WebdriverIO-mocha',
+      testFrameworkVersion: '9.44.3',
+      testFrameworkState: 'LOG',
+      timestamp: '2026-11-25T23:46:33.387Z',
+      uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+      kind: 'TEST_LOG',
+      message: '"Sesion mobile iniciada exitosamente en BrowserStack."',
+      level: 'INFO',
+      test_run_uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4'
+    }
+  ]
+} to 42186:0 (target=/api/v2/builds/dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj/logs/batch)
+2026-11-25T23:46:33.426Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.44.3","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"b497f56c-644d-4cf6-854a-d8e7d6b304e4","test_result":"passed","test_id":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_name":"TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_code":"async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,\"El contexto mobile debe estar definido\");console.info(\"Sesion mobile iniciada exitosamente en BrowserStack.\")}","test_file_path":"/Users/administrador/finqa-fintech-qa/tests/mobile/smoke.spec.ts","test_location":"tests/mobile/smoke.spec.ts","test_scope":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_scopes":["FINQA - Mobile E2E Suite (BrowserStack)"],"test_tags":[],"test_started_at":"2026-11-25T23:46:31.874Z","automate_session_name":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_failure":null,"test_failure_reason":null,"test_failure_type":null,"test_ended_at":"2026-11-25T23:46:33.398Z","automate_session_status":"passed","test_deferred":true,"logs":[]}
+2026-11-25T23:46:33.427Z CLI info [testhub:request-queue-handler]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'passed',
+    duration_in_ms: 1524,
+    started_at: '2026-11-25T23:46:31.874Z',
+    finished_at: '2026-11-25T23:46:33.398Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42186:0 (target=/api/v2/builds/dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj/batch)
+2026-11-25T23:46:33.762Z CLI info [testhub:request-queue-handler]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: 'e53e8a637004109ff1cb2c7ae1f4a89fcfc660de',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#3' },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7 Pro',
+              chromedriverPorts: [ [ 18133, 18143 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              systemPort: 8203,
+              bundleID: 'org.wikipedia.alpha',
+              bundleId: 'org.wikipedia.alpha',
+              skipServerInstallation: true,
+              udid: '33091FDH3003YE',
+              appPackage: 'org.wikipedia.alpha',
+              appActivity: 'org.wikipedia.main.MainActivity',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true
+            },
+            platformName: 'Android',
+            'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#3' },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '33091FDH3003YE',
+            chromedriverPorts: [ [ 18133, 18143 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            systemPort: 8203,
+            bundleID: 'org.wikipedia.alpha',
+            bundleId: 'org.wikipedia.alpha',
+            skipServerInstallation: true,
+            udid: '33091FDH3003YE',
+            appPackage: 'org.wikipedia.alpha',
+            appActivity: 'org.wikipedia.main.MainActivity',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            deviceUDID: '33091FDH3003YE',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2340',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7 Pro',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 130,
+            viewportRect: { left: 0, top: 130, width: 1080, height: 2049 }
+          },
+          platform: 'android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-11-25T23:46:31.874Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'b497f56c-644d-4cf6-854a-d8e7d6b304e4',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'passed',
+      duration_in_ms: 1524,
+      started_at: '2026-11-25T23:46:31.874Z',
+      finished_at: '2026-11-25T23:46:33.398Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  }
+] to 42186:0
+2026-11-25T23:46:33.768Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-25T23:46:34.314Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-11-25T23:46:34.321Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-25T23:46:34.909Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-11-25T23:46:35.512Z CLI info [testhub:module]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  stopBuild: dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj request={"finished_at":"2026-11-25T23:46:34.313Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-11-25T23:46:35.514Z CLI info  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-25T23:46:35.700Z CLI info [TEST REPORTING AND ANALYTICS:module]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Visit https://automation.browserstack.com/builds/dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj to view build report, insights, and many more debugging information all at one place!
+2026-11-25T23:46:35.706Z CLI info [main]  [dgdbgwin3x8zmf5girraua7r8950tq8waflowvtj]  [d4b1765f-c37c-429a-8a43-f997489e91cb]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-11-26T00:07:34.592Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"android","appium:deviceName":"Google Pixel 7 Pro","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://sample.app","projectName":"FinQA Mobile E2E","buildName":"build-mobile-01","sessionName":"TC-MOB-01: Smoke Test Mobile","debug":true,"networkLogs":true,"wdioService":"9.44.3"}],"isNonBstackA11yWDIO":false,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-11-26T00:07:34.622Z CLI info    Should start debug utility: undefined
+2026-11-26T00:07:34.630Z CLI info [testhub:module]   [d2486455-8a2f-4744-a033-05c4895f67bb]  Starting testhub from 42477:0
+2026-11-26T00:07:34.639Z CLI info   [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-11-26T00:07:34.649Z CLI info   [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-11-26T00:07:35.820Z CLI info   [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-11-26T00:07:35.823Z CLI info   [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-11-26T00:07:35.825Z CLI info   [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-11-26T00:07:35.857Z CLI info [testhub:module]   [d2486455-8a2f-4744-a033-05c4895f67bb]  startBuild: response=ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh
+2026-11-26T00:07:35.867Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-26T00:07:48.145Z CLI info [sdk:service]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Driver initialized as primary driver: platformIndex=0
+2026-11-26T00:08:07.059Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+    integrations: { browserstack: [Object] }
+  }
+} to 42477:0 (target=/api/v2/builds/ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh/batch)
+2026-11-26T00:08:07.076Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-11-26T00:08:06.215Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42477:0 (target=/api/v2/builds/ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh/batch)
+2026-11-26T00:08:07.768Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'WebdriverIO-mocha',
+      testFrameworkVersion: '9.44.3',
+      testFrameworkState: 'LOG',
+      timestamp: '2026-11-26T00:08:07.720Z',
+      uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+      kind: 'TEST_LOG',
+      message: '"Sesion mobile iniciada exitosamente en BrowserStack."',
+      level: 'INFO',
+      test_run_uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26'
+    }
+  ]
+} to 42477:0 (target=/api/v2/builds/ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh/logs/batch)
+2026-11-26T00:08:07.783Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.44.3","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"ca4f539f-829b-45f5-a812-39f5bb148e26","test_result":"passed","test_id":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_name":"TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_code":"async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,\"El contexto mobile debe estar definido\");console.info(\"Sesion mobile iniciada exitosamente en BrowserStack.\")}","test_file_path":"/Users/administrador/finqa-fintech-qa/tests/mobile/smoke.spec.ts","test_location":"tests/mobile/smoke.spec.ts","test_scope":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_scopes":["FINQA - Mobile E2E Suite (BrowserStack)"],"test_tags":[],"test_started_at":"2026-11-26T00:08:06.215Z","automate_session_name":"FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube","test_failure":null,"test_failure_reason":null,"test_failure_type":null,"test_ended_at":"2026-11-26T00:08:07.741Z","automate_session_status":"passed","test_deferred":true,"logs":[]}
+2026-11-26T00:08:07.786Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+    name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    body: {
+      lang: 'ecmascript',
+      code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+    },
+    identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+    scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+    file_name: 'tests/mobile/smoke.spec.ts',
+    vc_filepath: 'tests/mobile/smoke.spec.ts',
+    location: 'tests/mobile/smoke.spec.ts',
+    result: 'passed',
+    duration_in_ms: 1526,
+    started_at: '2026-11-26T00:08:06.215Z',
+    finished_at: '2026-11-26T00:08:07.741Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      app_lcnc: false
+    }
+  },
+  logs: []
+} to 42477:0 (target=/api/v2/builds/ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh/batch)
+2026-11-26T00:08:07.872Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: 'f8fdc891506b4d829dd281119100e6d64510f926',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#4' },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7 Pro',
+              chromedriverPorts: [ [ 18155, 18165 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              systemPort: 8205,
+              bundleID: 'org.wikipedia.alpha',
+              bundleId: 'org.wikipedia.alpha',
+              skipServerInstallation: true,
+              udid: '28051FDH3006SA',
+              appPackage: 'org.wikipedia.alpha',
+              appActivity: 'org.wikipedia.main.MainActivity',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true
+            },
+            platformName: 'Android',
+            'bstack:options': { hostName: 'MacBook-Air.local', buildIdentifier: '#4' },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28051FDH3006SA',
+            chromedriverPorts: [ [ 18155, 18165 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            systemPort: 8205,
+            bundleID: 'org.wikipedia.alpha',
+            bundleId: 'org.wikipedia.alpha',
+            skipServerInstallation: true,
+            udid: '28051FDH3006SA',
+            appPackage: 'org.wikipedia.alpha',
+            appActivity: 'org.wikipedia.main.MainActivity',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            deviceUDID: '28051FDH3006SA',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2340',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7 Pro',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 130,
+            viewportRect: { left: 0, top: 130, width: 1080, height: 2049 }
+          },
+          platform: 'android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-11-26T00:08:06.215Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+      name: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      body: {
+        lang: 'ecmascript',
+        code: 'async()=>{const wdioBrowser=globalThis.browser;const currentContext=await wdioBrowser.getContexts();import_node_assert.default.ok(currentContext,"El contexto mobile debe estar definido");console.info("Sesion mobile iniciada exitosamente en BrowserStack.")}'
+      },
+      identifier: 'TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scope: 'FINQA - Mobile E2E Suite (BrowserStack) - TC-MOB-01: Validar conexion inicial con dispositivo Android en la nube',
+      scopes: [ 'FINQA - Mobile E2E Suite (BrowserStack)' ],
+      file_name: 'tests/mobile/smoke.spec.ts',
+      vc_filepath: 'tests/mobile/smoke.spec.ts',
+      location: 'tests/mobile/smoke.spec.ts',
+      result: 'passed',
+      duration_in_ms: 1526,
+      started_at: '2026-11-26T00:08:06.215Z',
+      finished_at: '2026-11-26T00:08:07.741Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        app_lcnc: false
+      }
+    },
+    logs: []
+  }
+] to 42477:0
+2026-11-26T00:08:07.876Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-26T00:08:08.536Z CLI info [testhub:request-queue-handler]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Processing batch event [
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'WebdriverIO-mocha',
+        testFrameworkVersion: '9.44.3',
+        testFrameworkState: 'LOG',
+        timestamp: '2026-11-26T00:08:07.720Z',
+        uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26',
+        kind: 'TEST_LOG',
+        message: '"Sesion mobile iniciada exitosamente en BrowserStack."',
+        level: 'INFO',
+        test_run_uuid: 'ca4f539f-829b-45f5-a812-39f5bb148e26'
+      }
+    ]
+  }
+] to 42477:0
+2026-11-26T00:08:08.537Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-11-26T00:08:08.741Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-11-26T00:08:09.590Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-11-26T00:08:10.136Z CLI info [testhub:module]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  stopBuild: ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh request={"finished_at":"2026-11-26T00:08:08.741Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-11-26T00:08:10.168Z CLI info  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-11-26T00:08:10.364Z CLI info [TEST REPORTING AND ANALYTICS:module]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Visit https://automation.browserstack.com/builds/ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh to view build report, insights, and many more debugging information all at one place!
+2026-11-26T00:08:10.384Z CLI info [main]  [ijwv6nyf6mlsq0l4uddxarcr9qa9h0uudpcbsfuh]  [d2486455-8a2f-4744-a033-05c4895f67bb]  Received graceful signal termination (SIGTERM), performing cleanup
