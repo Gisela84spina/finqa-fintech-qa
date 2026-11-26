@@ -5,7 +5,7 @@ Proyecto de automatización de pruebas para un flujo financiero de transferencia
 ![Playwright](https://img.shields.io/badge/Playwright-TypeScript-2EAD33?logo=playwright&logoColor=white)
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-v9-EA5906?logo=webdriverio&logoColor=white)
 ![BrowserStack](https://img.shields.io/badge/BrowserStack-App%20Automate-F26B21)
-![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![CI](https://github.com/Gisela84spina/finqa-fintech-qa/actions/workflows/qa-fintech.yml/badge.svg)
 
 ---
 
