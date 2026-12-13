@@ -4,6 +4,7 @@ export default defineConfig({
   
   testDir: './tests',
   testIgnore: '**/mobile/**',
+  workers: 1, // los tests comparten los saldos del mismo servidor
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: 'http://localhost:3000',

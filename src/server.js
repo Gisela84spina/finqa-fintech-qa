@@ -17,10 +17,24 @@ app.get('/api/v1/accounts/:id/balance', (req, res) => {
 });
 
 app.post('/api/v1/transfers', async (req, res) => {
-  const { origin_account, destination_account, amount, currency, idempotency_key } = req.body;
+  const { origin_account, destination_account, amount, currency, idempotency_key } = req.body || {};
 
   if (!idempotency_key) {
     return res.status(400).json({ error: 'idempotency_key es obligatoria' });
+  }
+
+  // Validaciones de entrada: van antes de tocar la clave de idempotencia
+  if (typeof amount !== 'number' || amount <= 0 || !/^\d+(\.\d{1,2})?$/.test(String(amount))) {
+    return res.status(400).json({ error: 'Monto inválido: número positivo con hasta 2 decimales' });
+  }
+  if (origin_account === destination_account) {
+    return res.status(400).json({ error: 'Las cuentas de origen y destino deben ser distintas' });
+  }
+  if (!Object.hasOwn(accounts, origin_account) || !Object.hasOwn(accounts, destination_account)) {
+    return res.status(404).json({ error: 'Cuenta inválida' });
+  }
+  if (currency !== accounts[origin_account].currency || currency !== accounts[destination_account].currency) {
+    return res.status(400).json({ error: 'Moneda inválida para estas cuentas' });
   }
 
   if (!FIX_RACE_CONDITION) {
@@ -38,12 +52,14 @@ app.post('/api/v1/transfers', async (req, res) => {
   const origin = accounts[origin_account];
   const dest = accounts[destination_account];
 
-  if (!origin || !dest) return res.status(404).json({ error: 'Cuenta inválida' });
-  if (amount <= 0) return res.status(400).json({ error: 'Monto inválido' });
-  if (origin.balance < amount) return res.status(422).json({ error: 'Fondos insuficientes' });
+  if (origin.balance < amount) {
+    processedKeys.delete(idempotency_key); // no hubo movimiento: la clave se libera para reintentar
+    return res.status(422).json({ error: 'Fondos insuficientes' });
+  }
 
-  origin.balance -= amount;
-  dest.balance += amount;
+  // Redondeo a centavos para no arrastrar errores de punto flotante
+  origin.balance = Math.round((origin.balance - amount) * 100) / 100;
+  dest.balance = Math.round((dest.balance + amount) * 100) / 100;
   processedKeys.add(idempotency_key);
 
   res.status(201).json({

@@ -1,6 +1,6 @@
 # 💳 FinQA — Fintech Quality Assurance & Test Automation
 
-Proyecto de automatización de pruebas para un flujo financiero de transferencias, con foco en **idempotencia**, casos borde transaccionales y ejecución en **CI**. Incluye pruebas E2E Web con Playwright + TypeScript y pruebas E2E Mobile con WebdriverIO + Appium sobre dispositivos reales en BrowserStack. El análisis de requerimientos y el diseño de casos de prueba se apoyaron en IA (Claude).
+Proyecto de automatización de pruebas para un flujo financiero de transferencias, con foco en **idempotencia**, validaciones de entrada y ejecución en **CI**. Incluye pruebas de API con Playwright + TypeScript y un smoke test mobile de conexión con WebdriverIO + Appium sobre un dispositivo real en BrowserStack. Para el análisis y el diseño de pruebas me apoyé en IA (Claude).
 
 ![Playwright](https://img.shields.io/badge/Playwright-TypeScript-2EAD33?logo=playwright&logoColor=white)
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-v9-EA5906?logo=webdriverio&logoColor=white)
@@ -12,10 +12,11 @@ Proyecto de automatización de pruebas para un flujo financiero de transferencia
 ## 📌 Qué cubre este proyecto
 
 - **Automatización de API:** pruebas con Playwright + TypeScript contra el servidor de `src/`, ejecutadas automáticamente en CI.
-- **Idempotencia y concurrencia en transferencias:** verifica que reintentar una misma operación o enviar solicitudes simultáneas no genere movimientos duplicados, un riesgo crítico en sistemas de pagos.
-- **Automatización Mobile en la nube:** pruebas E2E con WebdriverIO v9 + Appium + Mocha en un Google Pixel 7 Pro real, vía BrowserStack App Automate.
-- **CI:** workflow de GitHub Actions que ejecuta la suite automáticamente.
-- **Análisis con IA:** uso de Claude para derivar reglas de negocio, criterios de aceptación y matrices de casos borde (valores límite, timeouts, precisión monetaria) antes de escribir los tests.
+- **Idempotencia y concurrencia en transferencias:** verifica que reintentar una operación o enviar solicitudes simultáneas no duplique movimientos, y que un rechazo por fondos insuficientes permita reintentar con la misma clave.
+- **Validaciones de entrada:** rechazo de montos inválidos, cuentas iguales o inexistentes y monedas que no corresponden, comprobando que los saldos no cambien.
+- **Smoke test mobile en la nube:** comprueba que se puede abrir una sesión en un Google Pixel 7 Pro real con la app de ejemplo de BrowserStack (`bs://sample.app`). No prueba una app de FinQA.
+- **CI:** workflow de GitHub Actions que ejecuta las pruebas de API con el servidor corregido (`FIX_BUG=true`).
+- **Análisis con IA:** uso de Claude como apoyo para analizar reglas de negocio y diseñar casos de prueba (capturas de la configuración y del pedido en `evidencias-qa/`).
 
 ---
 
@@ -28,10 +29,12 @@ finqa-fintech-qa/
 ├── src/
 │   └── server.js               # Servidor de la aplicación bajo prueba
 ├── tests/
-│   ├── transfers.idempotency.spec.ts   # Pruebas Web: idempotencia de transferencias
+│   ├── transfers.idempotency.spec.ts   # Pruebas de API: idempotencia y concurrencia
+│   ├── transfers.validation.spec.ts    # Pruebas de API: validaciones de entrada
 │   └── mobile/
-│       └── smoke.spec.ts       # Prueba E2E Mobile (WebdriverIO + Appium + BrowserStack)
-├── playwright.config.ts        # Configuración del runner web
+│       └── smoke.spec.ts       # Smoke test mobile (WebdriverIO + Appium + BrowserStack)
+├── evidencias-qa/              # Capturas de ejecuciones y del uso de IA
+├── playwright.config.ts        # Configuración de las pruebas de API
 ├── wdio.conf.ts                # Configuración del runner mobile (BrowserStack)
 └── package.json                # Dependencias y scripts
 ```
@@ -42,17 +45,17 @@ finqa-fintech-qa/
 
 | Área | Tecnologías |
 |---|---|
-| Automatización Web | Playwright, TypeScript |
+| Automatización de API | Playwright, TypeScript |
 | Automatización Mobile | WebdriverIO v9, Appium, Mocha, TypeScript |
 | Ejecución en la nube | BrowserStack App Automate (Android real: Google Pixel 7 Pro) |
 | CI/CD | GitHub Actions |
-| IA aplicada a QA | Claude (análisis de requerimientos y casos borde) |
+| IA aplicada a QA | Claude (análisis y diseño de casos de prueba) |
 
 ---
 
-## 📱 Ejecución E2E Mobile en BrowserStack
+## 📱 Smoke test mobile en BrowserStack
 
-La suite mobile valida flujos críticos de usuario sobre hardware real alojado en la nube, sin necesidad de SDK de Android ni emuladores locales.
+La prueba `TC-MOB-01` verifica la conexión con un dispositivo real en la nube, sin necesidad de SDK de Android ni emuladores locales. Usa la app de ejemplo de BrowserStack y es la base para sumar flujos de usuario.
 
 - **Estado:** ejecución verificada en BrowserStack (`1 passed`, confirmado por CLI y por el dashboard de App Automate).
 - **Observabilidad:** logs en tiempo real, inspección de red y grabación de video desde App Automate.
@@ -65,7 +68,7 @@ La suite mobile valida flujos críticos de usuario sobre hardware real alojado e
 
 ### Requisitos
 
-- Node.js 18 o superior
+- Node.js 20.19 o superior (en la rama 22, desde 22.12)
 - Cuenta de BrowserStack (solo para las pruebas mobile)
 
 ### Pasos
@@ -99,7 +102,7 @@ La suite mobile valida flujos críticos de usuario sobre hardware real alojado e
    npx playwright show-report
    ```
 
-5. Ejecutar pruebas Mobile (BrowserStack):
+5. Ejecutar el smoke test mobile (BrowserStack):
 
    ```bash
    export BROWSERSTACK_USERNAME="tu_usuario"
@@ -126,11 +129,15 @@ El servidor de prueba (`src/server.js`) tiene dos modos, controlados por la vari
 
 TC-IDEM-01 (dos pedidos secuenciales con la misma clave) pasa en ambos modos.
 
+Si la transferencia se rechaza por fondos insuficientes, la clave se libera y el mismo pedido se puede reintentar (TC-IDEM-03).
+
+**Limitación conocida:** reutilizar una clave ya procesada con datos distintos devuelve el mismo `409` que un reintento idéntico.
+
 ---
 
 ## 🎯 Qué demuestra este proyecto
 
-- Diseño de un framework de testing desde cero, con foco en riesgos reales de un sistema financiero.
+- Diseño de pruebas automatizadas con foco en riesgos reales de un sistema financiero.
 - Capacidad de pasar del análisis funcional a la implementación (TypeScript, Playwright, WebdriverIO).
 - Integración de pruebas en un pipeline de CI.
 - Uso práctico de IA para acelerar el análisis de requerimientos y el diseño de pruebas.
