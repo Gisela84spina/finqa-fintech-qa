@@ -33,3 +33,13 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 14
+
+      - name: Verify TC-IDEM-02 detects the bug
+        run: |
+          if npx playwright test --grep TC-IDEM-02 --reporter=list > bug.log 2>&1; then
+            cat bug.log
+            echo "TC-IDEM-02 paso con el defecto activado: no lo detecta"
+            exit 1
+          fi
+          cat bug.log
+          grep -q "1 failed" bug.log
